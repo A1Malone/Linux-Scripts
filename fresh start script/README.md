@@ -12,10 +12,10 @@ Script used for basic hardening of a new ubuntu server. Works with Ubuntu
 7. auditd: Enables Linux system auditing and basic security monitoring.
 
 ## Installation
-past or pull the script from github then run after a fresh install of ubuntu
+paste or pull the script from github then run after a fresh install of ubuntu
 
 ```bash
-chmod +x ubuntu-hardening.sh
-sudo ./ubuntu-hardening.sh
+chmod +x fresh-start-script.sh
+sudo ./fresh-start-script.sh
 ```
 
